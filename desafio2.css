@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins", sans-serif;
+
+}
+
+header {
+    margin-top: 47px;
+    margin-left: 42px;
+}
+
+.link-a {
+    font-weight: 400;
+    font-size: 14px;
+    letter-spacing: 0.88px;
+    text-align: center;
+    color: #17233D;
+    cursor: pointer;
+    margin-right: 32px;
+    line-height: 21px;
+
+}
+
+button {
+    font-weight: 500;
+    font-size: 16px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    color: #FFFFFF;
+    border: 1px solid #4CB538;
+    border-radius: 6px;
+    background: #6FBF44;
+    width: 124px;
+    height: 51px;
+    line-height: 24px;
+
+}
+
+.section-1 {
+    display: inline-block;
+}
+
+.section-2 {
+    display: inline-block;
+    margin-left: 84px;
+    width: 493px;
+}
+
+img {
+    width: 595.17822265625;
+    height: 500.0048828125;
+    margin-top: 246px;
+    margin-left: 121px;
+    display: inline-block;
+
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 62px;
+    line-height: 82px;
+    letter-spacing: 0.6px;
+    color: #161A49;
+    text-align: center;
+}
+
+p {
+    font-size: 18px;
+    line-height: 33px;
+    letter-spacing: 0.5px;
+    color: #4B505A;
+    margin-top: 47px;
+    margin-bottom: 55px;
+}
+
+.link-but {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 27px;
+    letter-spacing: 1px;
+    color: #6FBF44;
+    cursor: pointer;
+}
+
+@media screen and (max-width:900px) {
+
+    main {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    /*header {
+        opacity: 0;
+        pointer-events: none;*/
+    /* Impede cliques no header vazio */
+    /*transition: opacity 0.3;*/
+    /* Opcional: suave */
+    /*opacity: 0.1;
+        
+    }*/
+
+    /*.link-a{
+        display: none;
+        
+    }*/
+
+
+    /* Garante que o botão dentro do header receba cliques */
+    /*button {*/
+    /*pointer-events: auto;
+        opacity: 1;*/
+    /* Torna o botão visível novamente */
+    /*margin-right: auto;/* /* Empurra tudo para a direita, fixando o botão na esquerda */
+    /*order: -1; 
+
+        
+    }*/
+
+
+
+    header {
+        display: flex;
+        justify-content: flex-start;
+        /* Alinha o conteúdo à esquerda */
+        align-items: center;
+        /* Centraliza verticalmente */
+        
+
+    }
+
+    .links-a {
+        display: none;
+        /* Oculta os links como solicitado */
+    }
+
+    button {
+        /* Estilos do botão */
+        margin-right: auto;
+        /* Opcional: empurra tudo para a direita se houver mais itens */
+    }
+
+
+}
